@@ -25,3 +25,9 @@ This optimization study is carried out to showcase the capabilities of [foamBO](
 - Run the trials with load-balanced adaptive mesh refinement.
 - Run the trials on the HPC. This is easy, check [this example](https://github.com/FoamScience/OpenFOAM-Multi-Objective-Optimization/tree/main/examples/slurm) for inspiration.
 - Add chemistry mechanisms
+
+## License
+
+Copyright (C) 2023 Mohammed Elwardi Fadeli. Licensed under the [GNU General Public License](LICENSE), version 3 or (at your option) any later version.
+
+The license does not cover work by others: the GRI-Mech files in `SandiaD_LTS/chemkin` and the measurement data in `SandiaD_LTS/data`.
